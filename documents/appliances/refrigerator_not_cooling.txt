@@ -1,0 +1,32 @@
+Refrigerator Repair Manual - Refrigerator Not Cooling
+
+A refrigerator that is not cooling properly is commonly caused by dirty condenser coils, blocked air vents, faulty temperature settings, or a damaged evaporator fan.
+
+Before starting any appliance repair, unplug the refrigerator from the electrical outlet to avoid electrical shock.
+
+Common Symptoms:
+- Refrigerator section is warm
+- Freezer is working but refrigerator is not cooling
+- Motor runs continuously
+- Ice buildup inside freezer
+
+Required Tools:
+- Vacuum cleaner
+- Soft brush
+- Screwdriver
+- Multimeter
+- Flashlight
+
+Steps:
+1. Check that the refrigerator is receiving power and the plug is securely connected.
+2. Verify the temperature setting is between 35°F and 38°F.
+3. Remove items blocking air vents inside the refrigerator.
+4. Unplug the refrigerator before cleaning.
+5. Clean dust and debris from condenser coils using a brush or vacuum.
+6. Check if the evaporator fan is running when the freezer door is closed.
+7. Inspect the door gasket for cracks or gaps.
+8. Replace damaged door gasket if cold air is escaping.
+9. Plug the refrigerator back in and monitor cooling performance.
+
+Safety Warning:
+Do not attempt refrigerant repairs. Refrigerant systems require certified technicians.

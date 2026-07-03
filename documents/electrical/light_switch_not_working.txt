@@ -1,0 +1,32 @@
+Electrical Repair Manual - Light Switch Not Working
+
+A light switch that does not turn on a light may be caused by a failed switch, loose wiring, or a tripped circuit breaker.
+
+Electrical repairs can be dangerous. Always turn off power at the circuit breaker before working.
+
+Required Tools:
+- Non-contact voltage tester
+- Screwdriver
+- Wire connectors
+- Flashlight
+
+Common Causes:
+- Tripped breaker
+- Faulty switch
+- Loose wire connection
+- Burned contacts inside switch
+
+Steps:
+1. Turn off the circuit breaker supplying power to the switch.
+2. Verify power is off using a voltage tester.
+3. Remove the switch cover plate.
+4. Inspect wiring connections for loose wires.
+5. Tighten loose terminal screws.
+6. Replace the switch if internal components are damaged.
+7. Attach wires to the replacement switch.
+8. Install cover plate.
+9. Restore power and test the light.
+
+Safety Warning:
+Do not work on electrical wiring without confirming power is disconnected.
+Call a licensed electrician for complex wiring issues.

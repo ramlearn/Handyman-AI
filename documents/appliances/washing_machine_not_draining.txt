@@ -1,0 +1,33 @@
+Washing Machine Repair Manual - Washer Not Draining
+
+A washing machine that does not drain is usually caused by a clogged drain pump filter, blocked drain hose, or faulty drain pump.
+
+Before starting repair:
+Disconnect power from the washing machine and turn off the water supply.
+
+Required Tools:
+- Screwdriver
+- Bucket
+- Towels
+- Pliers
+- Flashlight
+
+Common Causes:
+- Drain hose blockage
+- Foreign objects inside pump filter
+- Failed drain pump
+- Incorrect drain hose installation
+
+Steps:
+1. Turn off electrical power to the washing machine.
+2. Close the water supply valves.
+3. Place towels and a bucket near the drain filter area.
+4. Remove and clean the drain pump filter.
+5. Check the drain hose for bends or blockages.
+6. Inspect the pump area for coins, buttons, or debris.
+7. Reconnect the drain hose.
+8. Restore power and run a short drain cycle.
+9. Verify that water drains properly.
+
+Safety Warning:
+Never open electrical components while the machine is connected to power.

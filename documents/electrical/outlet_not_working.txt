@@ -1,0 +1,22 @@
+Electrical Repair Manual - Electrical Outlet Not Working
+
+A power outlet that stops working may be caused by a tripped GFCI outlet, circuit breaker issue, loose connection, or damaged outlet.
+
+Required Tools:
+- Voltage tester
+- Screwdriver
+- Replacement outlet
+- Wire connectors
+
+Steps:
+1. Check if other outlets in the room are working.
+2. Reset nearby GFCI outlets by pressing the RESET button.
+3. Check the electrical panel for a tripped breaker.
+4. Turn off power before removing outlet covers.
+5. Test wires with a voltage tester.
+6. Inspect for loose or damaged connections.
+7. Replace the outlet if damaged.
+8. Restore power and verify operation.
+
+Safety Warning:
+Never touch exposed wires without confirming power is disconnected.
